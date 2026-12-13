@@ -58,7 +58,14 @@ from the README and report the results and a browser check I can repeat.
 
 A 60-minute version of the exercise was tested in a separate copy. The optional filter returned **Patterned tiles**, including when paired with Sunday, Clay and `tile`. Pairing it with Saturday returned no sessions. Unfiltered search still returned all six. Try either duration and compare what the agent changes in the shared search, website and MCP tool.
 
-See [AGENTS.md](AGENTS.md) for the project map and [the Software Factory start page](https://cjimenz.github.io/CJIMENZ/start/) for lessons and coaching.
+See [AGENTS.md](AGENTS.md) for the project map and [the Software Factory start page](https://cjimenz.github.io/CJIMENZ/start/) for more projects.
+
+## Learn with AI Coffee Shop
+
+- [Build & Ship a Web App](https://www.aicoffeeshop.dev/learn#module-12) · Build the workshop catalog and verify the local production preview. [Practice exercise](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md#module-12).
+- [MCP: Giving Claude Hands](https://www.aicoffeeshop.dev/learn#module-10) · Trace what an MCP tool can do and where its permissions apply. [Practice exercise](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md#module-10).
+
+For coaching or a custom build, [work with CJ](https://cjimenz.github.io/CJIMENZ/work-with-me/?from=profile).
 
 ## License
 
